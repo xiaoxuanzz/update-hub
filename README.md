@@ -156,3 +156,8 @@ E:\update-hub\
 - 攻击检测：60秒内 20+ 次 rate_block 事件触发攻击锁，自动屏蔽公网流量
 - 封禁策略：24小时内 3+ 次限流触发自动封禁，封禁 24 小时
 - 爬虫识别：27 种爬虫 UA 规则库，爬虫访问返回虚假 1MB 文件
+
+联系作者：https://space.bilibili.com/521205099
+如果觉得对你有帮助的，可以支持一下up哦，感激不尽
+<img src="https://raw.githubusercontent.com/xiaoxuanzz/zanshang/main/images/wx.png" alt="wx" width="25%">
+<img src="https://raw.githubusercontent.com/xiaoxuanzz/zanshang/main/images/zfb.jpg" alt="zfb" width="25%">
